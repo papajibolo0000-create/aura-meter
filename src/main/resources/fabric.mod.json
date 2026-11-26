@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "aurameter",
+  "version": "${version}",
+  "name": "Aura Meter",
+  "description": "Gen-Z aura HUD: every clutch, fall and Creeper moment changes your Aura.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.aurameter.AuraMeter"],
+    "client": ["com.aurameter.client.AuraMeterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
